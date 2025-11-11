@@ -1,0 +1,15 @@
+
+export enum TestState {
+  IDLE = 'IDLE',
+  TESTING_PING = 'TESTING_PING',
+  TESTING_DOWNLOAD = 'TESTING_DOWNLOAD',
+  TESTING_UPLOAD = 'TESTING_UPLOAD',
+  FINISHED = 'FINISHED',
+  ERROR = 'ERROR',
+}
+
+export interface SpeedTestResults {
+  ping: number | null;
+  download: number | null;
+  upload: number | null;
+}

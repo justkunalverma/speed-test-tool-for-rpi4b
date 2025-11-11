@@ -1,0 +1,5 @@
+{
+  "name": "React Internet Speed Test",
+  "description": "A simple, lightweight, and clean GUI tool built with React and Tailwind CSS that measures and displays internet speed (download, upload, ping) in a minimal interface.",
+  "requestFramePermissions": []
+}
